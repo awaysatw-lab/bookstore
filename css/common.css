@@ -6,8 +6,8 @@ body {
 }
 
 .container {
+   .container {
     width: 1060px;
-    height: 100%;
     margin: 0 auto;
     background: gray;
     display: flex;
@@ -15,6 +15,15 @@ body {
     align-items: center;
 }
 
+/* 높이가 꼭 필요한 상단 배너 컨테이너에만 height: 100% 부여 */
+#top_banner .container {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 100%; 
+    background: transparent;
+}
 /* ================= 최상단 띠배너 ================= */
 #top_banner {
     position: relative;
