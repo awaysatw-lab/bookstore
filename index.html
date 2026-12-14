@@ -76,28 +76,77 @@
             </div>
         </div>
 
-        <!-- 메인 내비게이션 (GNB) -->
-        <nav id="header_bottom">
+       <!-- ================= 본문 (메인 배너 + 상품 진열) ================= -->
+    <main>
+        <!-- 1. 메인 비주얼 슬라이드 영역 -->
+        <section class="main_visual">
             <div class="container">
-                <ul>
-                    <li><a href="#">전체카테고리</a></li>
-                    <li><a href="#">베스트</a></li>
-                    <li><a href="#">신상품</a></li>
-                    <li><a href="#">특가혜택</a></li>
-                    <li><a href="#">기획전</a></li>
-                    <li><a href="#">이벤트</a></li> <!-- nth-of-type(6): red 적용 -->
-                    <li><a href="#">쿠폰존</a></li> <!-- nth-of-type(7): red 적용 -->
+                <div class="visual_box">
+                    <h2>SEASON OFF 최대 70% 할인</h2>
+                    <p>지금 가장 인기 있는 트렌드 아이템을 만나보세요</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. 주간 베스트 상품 (4단 그리드) -->
+        <section class="product_section">
+            <div class="container">
+                <h3 class="sec_title">주간 베스트 상품</h3>
+                <ul class="product_list">
+                    <li>
+                        <a href="#">
+                            <div class="thumb">상품 이미지 1</div>
+                            <p class="name">데일리 코튼 오버핏 셔츠</p>
+                            <p class="price"><span class="sale">20%</span> <strong>32,000원</strong></p>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <div class="thumb">상품 이미지 2</div>
+                            <p class="name">슬림핏 와이드 데님 팬츠</p>
+                            <p class="price"><span class="sale">15%</span> <strong>45,000원</strong></p>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <div class="thumb">상품 이미지 3</div>
+                            <p class="name">미니멀 레더 크로스백</p>
+                            <p class="price"><span class="sale">30%</span> <strong>59,000원</strong></p>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <div class="thumb">상품 이미지 4</div>
+                            <p class="name">경량 쿠션 러닝 스니커즈</p>
+                            <p class="price"><span class="sale">10%</span> <strong>79,000원</strong></p>
+                        </a>
+                    </li>
                 </ul>
             </div>
-        </nav>
-    </header>
-
-    <!-- ================= 본문 (임시) ================= -->
-    <main>
-        <div class="container">
-            메인 콘텐츠 영역 (높이 500px 이상)
-        </div>
+        </section>
     </main>
+
+    <!-- ================= 우측 플로팅 퀵메뉴 ================= -->
+    <aside id="quick_menu">
+        <ul>
+            <li><a href="#">장바구니<br><span>(0)</span></a></li>
+            <li><a href="#">최근본상품</a></li>
+            <li><a href="#top" class="btn_top">▲ TOP</a></li>
+        </ul>
+    </aside>
+
+    <!-- ================= 동작 기능 (JavaScript) ================= -->
+    <script>
+        // 상단 띠배너 닫기 버튼 클릭 시 배너 숨김 처리
+        const closeBtn = document.querySelector('#top_banner .close_btn');
+        const topBanner = document.getElementById('top_banner');
+
+        if (closeBtn) {
+            closeBtn.addEventListener('click', function() {
+                topBanner.style.display = 'none';
+            });
+        }
+    </script>
 
     <!-- ================= 푸터 ================= -->
     <footer>
